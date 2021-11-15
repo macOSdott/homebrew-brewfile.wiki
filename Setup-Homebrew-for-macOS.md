@@ -9,3 +9,7 @@ force-update homebrew file
 list all installed formulaes and casks
 
 `brew list`
+
+> only list casks
+
+`brew list --casks`
