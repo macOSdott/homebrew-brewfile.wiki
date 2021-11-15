@@ -1,11 +1,11 @@
 ## Homebrew Commands
 
-> force-update homebrew file
+force-update homebrew file
 
 `brew bundle dump -f`
 
 ***
 
-> list all installed formulaes and casks
+list all installed formulaes and casks
 
 `brew list`
