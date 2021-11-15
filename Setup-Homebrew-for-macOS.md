@@ -4,6 +4,8 @@
 
 `brew bundle dump -f`
 
+***
+
 > list all installed formulaes and casks
 
 `brew list`
